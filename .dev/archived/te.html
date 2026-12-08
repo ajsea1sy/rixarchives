@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TE Online & Its Incompetent Staff: RixArchives</title>
+  <style>
+    :root {
+      --bg-primary: #0d1117;
+      --bg-secondary: #161b22;
+      --bg-tertiary: #21262d;
+      --border-color: #30363d;
+      --text-main: #c9d1d9;
+      --text-heading: #f0f6fc;
+      --text-muted: #8b949e;
+      --accent-blue: #58a6ff;
+      --accent-red: #f85149;
+      --accent-yellow: #d29922;
+      --code-bg: rgba(110, 118, 129, 0.15);
+      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-primary); color: var(--text-main);
+      font-family: var(--font-stack); font-size: 16px; line-height: 1.6;
+      min-height: 100vh;
+    }
+    .app-container { display: flex; width: 100%; }
+    .sidebar-left {
+      width: 260px; background: var(--bg-secondary);
+      border-right: 1px solid var(--border-color); padding: 24px 16px;
+      position: sticky; top: 0; height: 100vh; overflow-y: auto; flex-shrink: 0;
+    }
+    .sidebar-title {
+      font-size: 12px; font-weight: 700; text-transform: uppercase;
+      color: var(--text-muted); letter-spacing: .5px; margin-bottom: 16px;
+    }
+    .toc-list { list-style: none; }
+    .toc-list li { margin-bottom: 9px; }
+    .toc-list a {
+      color: var(--text-muted); text-decoration: none; font-size: 13px;
+    }
+    .toc-list a:hover { color: var(--accent-blue); }
+    .toc-list .sub-item { padding-left: 14px; font-size: 12px; }
+    .main-content {
+      flex: 1; width: 100%; max-width: 900px;
+      padding: 40px 48px; margin: 0 auto;
+    }
+    h1, h2, h3 { color: var(--text-heading); font-weight: 600; line-height: 1.25; }
+    h1 {
+      font-size: 2rem; padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-color); margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 1.4rem; padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-color);
+      margin-top: 36px; margin-bottom: 16px;
+    }
+    h3 { font-size: 1.1rem; margin-top: 24px; margin-bottom: 12px; }
+    p { margin-bottom: 16px; }
+    ul { padding-left: 24px; margin-bottom: 16px; }
+    li { margin-bottom: 7px; }
+    hr { height: 4px; margin: 32px 0; background: var(--border-color); border: 0; }
+    code {
+      font-family: var(--font-mono); font-size: 85%;
+      background: var(--code-bg); padding: .2em .4em;
+      border-radius: 6px; color: var(--text-heading);
+    }
+    blockquote {
+      padding: 12px 16px; color: var(--text-muted);
+      border-left: 4px solid var(--accent-yellow);
+      background: var(--bg-secondary); border-radius: 0 6px 6px 0;
+      margin-bottom: 20px; font-size: 14px;
+    }
+    .quote-block {
+      border-left-color: var(--border-color);
+      background: var(--bg-tertiary);
+      color: var(--text-main);
+    }
+    .quote-source { display: block; color: var(--text-muted); margin-top: 8px; font-size: 12px; }
+    .status-banner {
+      padding: 12px 16px; color: var(--text-muted);
+      background: var(--bg-secondary); border-left: 4px solid var(--accent-blue);
+      border-radius: 0 6px 6px 0; margin-bottom: 20px; font-size: 14px;
+    }
+    .status-banner strong { color: var(--text-heading); }
+    .table-container { overflow-x: auto; margin-bottom: 24px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td {
+      padding: 10px 14px; border: 1px solid var(--border-color);
+      text-align: left; vertical-align: top;
+    }
+    th { background: var(--bg-secondary); color: var(--text-heading); font-weight: 600; }
+    tr:nth-child(even) { background: var(--bg-secondary); }
+    .tag {
+      display: inline-block; padding: 2px 7px;
+      border: 1px solid var(--border-color); border-radius: 4px;
+      font-size: 12px; margin: 2px 3px 2px 0; color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .muted { color: var(--text-muted); font-size: 14px; }
+    .chapter-note { color: var(--text-muted); font-size: 14px; }
+    a { color: var(--accent-blue); }
+    @media (max-width: 900px) {
+      .sidebar-left { display: none; }
+      .main-content { padding: 28px 22px; }
+    }
+    @media (max-width: 520px) {
+      .main-content { padding: 20px 16px; }
+      h1 { font-size: 1.65rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="app-container">
+  <main class="main-content">
+    <div class="status-banner">
+      <strong>Status:</strong> Docs released, no updates yet.
+    </div>
+     <div class="status-banner">
+      <strong>Desired Outcome:</strong> Current staff to no longer take moderation actions, hire a new set of more competent applicants to do so instead. Such as past experience, professionalism, etc.
+    </div>
+
+    <h1>TE Online & Its Incompetent Staff</h1>
+
+    <blockquote>
+      <strong>Disclaimer:</strong>
+      This document does not condone witch-hunting or harassment of individuals involved.
+    </blockquote>
+
+    <section id="overview">
+      <h2>Overview</h2>
+      <p></p>
+      <ul>
+        <li><strong>Community:</strong> Twilit Essentials (TE Online)</li>
+        <li><strong>Subject:</strong> The negative effect of moderation practices on players.</li>
+        <li><strong>Summary:</strong> Abuse of administrative tools, including cheat-related, harsh conduct and moderation actions following player reactions.</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section id="involvement">
+      <h2>Involvement Roles</h2>
+      <p class="muted">Names below are online aliases. Role descriptions reflect the account of each person's involvement and are not legal or identity information.</p>
+      <div class="table-container">
+        <table>
+          <thead><tr><th>Alias</th><th>Assessment / Involvement</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Rix</td>
+              <td><span class="tag">Investigator (Lead)</span><span class="tag">Playtester (Former)</span><span class="tag">Testifier</span><span class="tag">Victim</span><br>Former TE Online playtester; compiler and lead of the investigation. Expresses a negative view on the practices of moderators "as a joke," and very strict targetted harassment regarding Xen; in disgust of Fimmel not taking action. Describes pitching to be a staff member while presenting previous experience; Fimmel brushed her off told her to be patient as to not rush him, as he was working on a "Moderator" role, despite giving Administrator powers to Geotypical and Xen with no true reasoning to it.</td>
+            </tr>
+            <tr>
+              <td>Manuel Manfred</td>
+              <td><span class="tag">Investigator (Interviewer)</span><span class="tag">Testifier</span><br>Expressed a negative opinion of the staff team, particularly Xen. Also alleges that the team as a whole doesn't act the same anymore.</td></td>
+            </tr>
+            <tr>
+              <td>ProLinkpro</td>
+              <td><span class="tag">Testifier</span><span class="tag">Victim</span><br>Expressed a negative opinion of the staff team, particularly Xen</td>
+            </tr>
+            <tr>
+              <td>Xen</td>
+              <td><span class="tag">Administrator</span><br>Allegations concerning alleged cheat use and administrative conduct. While also threatening and banning those who do relatively harmless actions. Does not express empathy for those affected.</td>
+            </tr>
+            <tr>
+              <td>Fimmel</td>
+              <td><span class="tag">Twilit Essentials Developer</span><br>Named in a concern about Xen that were not addressed. Does not express empathy for those affected.</td>
+            </tr>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <hr>
+
+    <section id="testimonies">
+      <h2>Testimonies</h2>
+      <p>The supplied notes describe a recurring concern: some players reportedly feel that associates such as Xen abuse their authority, while Fimmel or other staff members do not take effective action nor de-escalate it. Spelling, capitalization, and wording have not been edited.</p>
+
+      <h3>ProLinkpro</h3>
+      <blockquote class="quote-block">
+        "Finally someone beat up this guy he always abuses cheats"
+        <span class="quote-source">— ProLinkpro, statement to Luka</span>
+      </blockquote>
+
+      <h3>Rix</h3>
+      <blockquote class="quote-block">
+        "i honestly dont see the point anymore if xens gonna tease me and then ban me when i react to it<br>
+        probably the last time i ever give my time to this group, i feel used and disrespected constantly"
+        <span class="quote-source">— Rix, to Fimmel</span>
+      </blockquote>
+
+      <blockquote class="quote-block">
+        "bingo exactly why i seperated<br>
+        xen is an admin abusing piece of shit"
+        <span class="quote-source">— Rix, to Manuel Manfred</span>
+      </blockquote>
+
+      <h3>Manuel Manfred</h3>
+      <blockquote class="quote-block">
+        "ive been doing some shenanigans, and xen is borderline about to abuse his admin powers on me"
+        <span class="quote-source">— Manuel Manfred, to Rix</span>
+      </blockquote>
+
+      <blockquote class="quote-block">
+        "since im just built different i cant be botherd by his constant cheat abuse. but i can see why normal people would be super annoyed, since you literaly cant move while he spams bomb arrows"
+        <span class="quote-source">— Manuel Manfred, to Rix</span>
+      </blockquote>
+    </section>
+
+    <hr>
+
+    <section id="chapter1">
+      <h2>1. Reported Abuse of Authority</h2>
+      <p>The primary allegation is that Xen used staff privileges and cheat-related abilities in ways that negatively affected players. The testimony also raises concern that players who reacted to this conduct or did smaller harmless actions could then face unfair moderation action.</p>
+
+      <h3 id="chapter1-1">1.1 Reported Player Impact</h3>
+      <ul>
+        <li><strong>Cheat abuse:</strong> ProLinkpro and Manuel Manfred both make statements describing Xen as abusing cheats.</li>
+        <li><strong>Reported use of turbo-speed and bomb arrows:</strong> Manuel Manfred says that repeated use of this could prevent ordinary players from acting and make gameplay frustrating.</li>
+        <li><strong>Taunting to then ban:</strong> Rix says Xen would tease and then ban when she reacted.</li>
+        <li><strong>Perceived misuse of staff authority:</strong> Manuel Manfred says Xen appeared close to abusing administrative powers against him.</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section id="chapter2">
+      <h2>2. Staff Response and Accountability</h2>
+      <p>A second concern even where players report problematic conduct, they believe that other staff members do not adequately address it.</p>
+      <ul>
+        <li><strong>Reported lack of intervention:</strong> Players feel staff members such as Fimmel or others do not take action in response to concerns about Xen.</li>
+        <li><strong>Moderation consequences:</strong> Rix's statement describes a situation in which she felt that reacting negatively to teasing from Xen led to a ban.</li>
+        <li><strong>Player confidence:</strong> The testimonies indicate that these experiences contributed to frustration, distrust, and a decision by Rix to separate from the group.</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section id="counterarguments">
+      <h2>Counterarguments</h2>
+      <p>The original notes identify two possible responses to criticism and provide brief rebuttals.</p>
+
+      <h3>“CoC didn't have moderation; but TE does, that is a step up.” / “TE doesn't need moderation, but here we are.”</h3>
+      <p>The presence of a moderation team is not, by itself, proof that moderation is effective. The concern raised is that the moderation team is allegedly making player experiences worse.</p>
+
+      <h3>“I've never seen (Individual) act like that.”</h3>
+      <p>Not every player will necessarily experience the same avbuse. It suggests that some moderators may treat certain players differently or that the reported behavior may not affect everyone.</p>
+    </section>
+
+    <hr>
+
+    <section id="conclusion">
+      <h2>Conclusion</h2>
+      <p>The supplied testimonies describe a loss of trust in TE Online's staff team, centered on allegations of cheat abuse, misuse of administrative authority, and no intervention by other staff members. The accounts also describe frustration with moderation actions and the effect those experiences had on players' willingness to remain involved.</p>
+    </section>
+  </main>
+</div>
+</body>
+</html>
